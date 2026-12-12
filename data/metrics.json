@@ -1,0 +1,31 @@
+{
+  "training_points": 500,
+  "test_points": 300,
+  "fourier_features": 128,
+  "gamma": 1.0,
+  "kernel_probe_points": 80,
+  "off_diagonal_kernel_mae": 0.05961041671814132,
+  "results": [
+    {
+      "method": "Linear logistic",
+      "accuracy": 0.8766666666666667,
+      "balanced_accuracy": 0.8766666666666667,
+      "f1_class_1": 0.8770764119601329,
+      "errors": 37
+    },
+    {
+      "method": "Fourier logistic",
+      "accuracy": 0.98,
+      "balanced_accuracy": 0.98,
+      "f1_class_1": 0.9798657718120806,
+      "errors": 6
+    },
+    {
+      "method": "RBF SVC",
+      "accuracy": 0.9833333333333333,
+      "balanced_accuracy": 0.9833333333333334,
+      "f1_class_1": 0.9831649831649831,
+      "errors": 5
+    }
+  ]
+}
